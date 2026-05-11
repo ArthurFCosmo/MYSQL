@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "213f22049b1bac49",
+    "type": "split",
+    "children": [
+      {
+        "id": "600f5b81cff85ff2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82bb5270a2e894dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. 🧠 MySQL — Guia de Estudos Organizado.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. 🧠 MySQL — Guia de Estudos Organizado"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "aade3b68ee3cf616",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6035c3660f3ada0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf10b73318ee7814",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "5c02f977acffee8e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "2b9acd3a379bc1a9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6b18968239a4394c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e00b0d49c2d1b663",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89238ea8f6ab5df3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1. 🧠 MySQL — Guia de Estudos Organizado.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para 1. 🧠 MySQL — Guia de Estudos Organizado"
+            }
+          },
+          {
+            "id": "3af91343c8c4996c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1. 🧠 MySQL — Guia de Estudos Organizado.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para 1. 🧠 MySQL — Guia de Estudos Organizado"
+            }
+          },
+          {
+            "id": "f95808e4a061ae11",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "7e0392af07c29394",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "d1fb7922f2f9d0fb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1. 🧠 MySQL — Guia de Estudos Organizado.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de 1. 🧠 MySQL — Guia de Estudos Organizado"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "82bb5270a2e894dd",
+  "lastOpenFiles": [
+    "16. 🔄 Relacionamento Muitos para Muitos.md",
+    "15. 🤝 JOIN.md",
+    "1. 🧠 MySQL — Guia de Estudos Organizado.md",
+    "2. 🧱 Criação de Tabelas.md",
+    "14. 🔗 Chaves Estrangeiras.md",
+    "13. ❌ UPDATE DELETE e TRUNCATE.md",
+    "12. 🛠️ ALTER TABLE.md",
+    "11. 📦 GROUP BY e HAVING.md",
+    "10. 📊 Funções de Agregação.md",
+    "9. 🔎 LIKE e Busca por Texto.md",
+    "8. ⚖️ Operadores Lógicos.md",
+    "7. 📌 Ordenação com ORDER BY.md",
+    "6. 🎯Filtros com WHERE.md",
+    "5. 🔍 Consultas com SELECT.md",
+    "4. ➕ Inserindo Dados.md",
+    "3. 🎲 Tipos de Dados.md",
+    "Bem-vindo.md"
+  ]
+}
