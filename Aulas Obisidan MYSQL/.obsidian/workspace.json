@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. 🧠 MySQL — Guia de Estudos Organizado.md",
+                "file": "2. 🧱 Criação de Tabelas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. 🧠 MySQL — Guia de Estudos Organizado"
+              "title": "2. 🧱 Criação de Tabelas"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de arquivos"
@@ -185,9 +187,9 @@
   },
   "active": "82bb5270a2e894dd",
   "lastOpenFiles": [
+    "1. 🧠 MySQL — Guia de Estudos Organizado.md",
     "16. 🔄 Relacionamento Muitos para Muitos.md",
     "15. 🤝 JOIN.md",
-    "1. 🧠 MySQL — Guia de Estudos Organizado.md",
     "2. 🧱 Criação de Tabelas.md",
     "14. 🔗 Chaves Estrangeiras.md",
     "13. ❌ UPDATE DELETE e TRUNCATE.md",
